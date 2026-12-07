@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/teamsoltum/soltum/main/docs/media/soltum-banner-anim.gif" alt="SolTum Labs Quantum Privacy and Safety Layer on Solana" width="100%" />
+  <img src="https://raw.githubusercontent.com/SolTumLabs/soltum/main/docs/media/soltum-banner-anim.gif" alt="SolTum Labs Quantum Privacy and Safety Layer on Solana" width="100%" />
 </p>
 
 <h1 align="center">SolTum Labs</h1>
@@ -48,5 +48,5 @@ Every time a standard Solana wallet signs a transaction, its public key is perma
 <hr/>
 
 <p align="center">
-  <a href="https://github.com/teamsoltum/soltum"><strong>Explore the SolTum Repo →</strong></a>
+  <a href="https://github.com/SolTumLabs/soltum"><strong>Explore the SolTum Repo →</strong></a>
 </p>
